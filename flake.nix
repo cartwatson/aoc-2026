@@ -15,6 +15,8 @@
         name = "aoc-2026";
         packages = with pkgs; [
           go
+          gopls
+          gotools
         ];
 
         shellHook = ''
