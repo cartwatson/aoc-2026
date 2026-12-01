@@ -9,5 +9,6 @@ result-*
 **/.nixos-test-history
 
 # Advent of Code
+# Hide puzzle inputs as requested https://adventofcode.com/2026/about#faq_copying
 input.txt
-*.txt
+puzzle.md
