@@ -9,7 +9,7 @@ import (
 	"strings"
 )
 
-func main() {
+func parseInputFile() []byte {
 	// parse list
 	input := os.Args[1] // ASSUMES: go run ./day1 ./day1/input.txt
 	path := filepath.Join(input)
@@ -17,6 +17,11 @@ func main() {
 	if err != nil {
 		panic(err)
 	}
+	return data
+}
+
+func main() {
+	data := parseInputFile()
 	inputList := strings.SplitSeq(string(data), "\n")
 
 	// turn list into map of `seen_values: count`
